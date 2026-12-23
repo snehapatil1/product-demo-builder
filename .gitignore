@@ -1,0 +1,15 @@
+.env
+data/
+__pycache__/
+*.mp4
+*.webm
+!tests/fixtures/**/*.mp4
+!tests/fixtures/**/*.webm
+
+# Local tooling
+.venv/
+.pytest_cache/
+.DS_Store
+
+# Project files
+PROGRESS.md

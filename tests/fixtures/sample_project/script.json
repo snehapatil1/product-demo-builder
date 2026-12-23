@@ -1,0 +1,111 @@
+{
+  "audience": "executive",
+  "preset": "website_3min",
+  "segments": [
+    {
+      "segment_id": 1,
+      "step_id": 1,
+      "start_s": 0.0,
+      "end_s": 4.1,
+      "narration": "Status gets lost in spreadsheets. Tasklane keeps every task in one place.",
+      "sources": [
+        "product_spec.md#chunk_1"
+      ],
+      "supported": true,
+      "support_reason": "",
+      "approved": false
+    },
+    {
+      "segment_id": 2,
+      "step_id": 2,
+      "start_s": 4.1,
+      "end_s": 7.2,
+      "narration": "Your team signs in with a work email, and passwords stay hidden.",
+      "sources": [
+        "feature_guide.md#chunk_1"
+      ],
+      "supported": true,
+      "support_reason": "",
+      "approved": false
+    },
+    {
+      "segment_id": 3,
+      "step_id": 3,
+      "start_s": 7.2,
+      "end_s": 10.0,
+      "narration": "Everyone lands straight on the projects list.",
+      "sources": [
+        "feature_guide.md#chunk_1"
+      ],
+      "supported": true,
+      "support_reason": "",
+      "approved": false
+    },
+    {
+      "segment_id": 4,
+      "step_id": 4,
+      "start_s": 10.0,
+      "end_s": 13.1,
+      "narration": "Each project shows its owner and progress at a glance.",
+      "sources": [
+        "product_spec.md#chunk_1"
+      ],
+      "supported": true,
+      "support_reason": "",
+      "approved": false
+    },
+    {
+      "segment_id": 5,
+      "step_id": 5,
+      "start_s": 13.1,
+      "end_s": 17.6,
+      "narration": "Capturing new work takes only a few seconds.",
+      "sources": [
+        "feature_guide.md#chunk_1"
+      ],
+      "supported": true,
+      "support_reason": "",
+      "approved": false
+    },
+    {
+      "segment_id": 6,
+      "step_id": 6,
+      "start_s": 17.6,
+      "end_s": 20.4,
+      "narration": "The new task appears right away, with a clear owner.",
+      "sources": [
+        "product_spec.md#chunk_1"
+      ],
+      "supported": true,
+      "support_reason": "",
+      "approved": false
+    },
+    {
+      "segment_id": 7,
+      "step_id": 7,
+      "start_s": 20.4,
+      "end_s": 23.5,
+      "narration": "One click marks it done, and progress updates immediately.",
+      "sources": [
+        "release_notes.md#chunk_1"
+      ],
+      "supported": true,
+      "support_reason": "",
+      "approved": false
+    },
+    {
+      "segment_id": 8,
+      "step_id": 8,
+      "start_s": 23.5,
+      "end_s": 27.0,
+      "narration": "The Dashboard shows progress across every project, so managers check status in seconds.",
+      "sources": [
+        "release_notes.md#chunk_1"
+      ],
+      "supported": true,
+      "support_reason": "",
+      "approved": false
+    }
+  ],
+  "status": "draft"
+}

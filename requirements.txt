@@ -1,0 +1,10 @@
+streamlit
+openai
+python-dotenv
+chromadb
+pypdf
+playwright
+moviepy
+pillow
+flask
+pytest

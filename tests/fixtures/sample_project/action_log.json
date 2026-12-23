@@ -1,0 +1,74 @@
+[
+  {
+    "step_id": 1,
+    "start_s": 0.0,
+    "end_s": 4.1,
+    "screenshot": "screens/step_01.png",
+    "status": "ok",
+    "verified": true,
+    "note": ""
+  },
+  {
+    "step_id": 2,
+    "start_s": 4.1,
+    "end_s": 7.2,
+    "screenshot": "screens/step_02.png",
+    "status": "ok",
+    "verified": true,
+    "note": ""
+  },
+  {
+    "step_id": 3,
+    "start_s": 7.2,
+    "end_s": 10.0,
+    "screenshot": "screens/step_03.png",
+    "status": "ok",
+    "verified": true,
+    "note": ""
+  },
+  {
+    "step_id": 4,
+    "start_s": 10.0,
+    "end_s": 13.1,
+    "screenshot": "screens/step_04.png",
+    "status": "ok",
+    "verified": true,
+    "note": ""
+  },
+  {
+    "step_id": 5,
+    "start_s": 13.1,
+    "end_s": 17.6,
+    "screenshot": "screens/step_05.png",
+    "status": "ok",
+    "verified": true,
+    "note": ""
+  },
+  {
+    "step_id": 6,
+    "start_s": 17.6,
+    "end_s": 20.4,
+    "screenshot": "screens/step_06.png",
+    "status": "ok",
+    "verified": true,
+    "note": ""
+  },
+  {
+    "step_id": 7,
+    "start_s": 20.4,
+    "end_s": 23.5,
+    "screenshot": "screens/step_07.png",
+    "status": "ok",
+    "verified": true,
+    "note": ""
+  },
+  {
+    "step_id": 8,
+    "start_s": 23.5,
+    "end_s": 27.0,
+    "screenshot": "screens/step_08.png",
+    "status": "ok",
+    "verified": true,
+    "note": ""
+  }
+]

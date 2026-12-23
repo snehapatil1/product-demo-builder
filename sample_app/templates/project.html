@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+{% block title %}{{ project.name }}{% endblock %}
+{% block content %}
+<p><a href="{{ url_for('projects') }}">Back to projects</a></p>
+<h1>{{ project.name }}</h1>
+<p>{{ project.description }}</p>
+<p class="muted">Owner: {{ project.owner }} · {{ progress.done }} of {{ progress.total }} tasks done ({{ progress.pct }}%)</p>
+<div class="bar" aria-hidden="true"><span style="width: {{ progress.pct }}%"></span></div>
+
+<section class="card">
+  <h2>Add a task</h2>
+  <form method="post" action="{{ url_for('add_task', project_id=project.id) }}" class="inline-form">
+    <div>
+      <label for="title">Task name</label>
+      <input id="title" name="title" type="text" required>
+    </div>
+    <div>
+      <label for="assignee">Assignee</label>
+      <select id="assignee" name="assignee">
+        {% for person in team %}<option value="{{ person }}">{{ person }}</option>{% endfor %}
+      </select>
+    </div>
+    <button type="submit" class="primary">Add task</button>
+  </form>
+</section>
+
+<section class="card">
+  <h2>Tasks</h2>
+  <table>
+    <thead><tr><th>Task</th><th>Assignee</th><th>Due</th><th>Status</th><th>Action</th></tr></thead>
+    <tbody>
+      {% for t in tasks %}
+      <tr class="{{ 'done' if t.done }}">
+        <td>{{ t.title }}</td>
+        <td>{{ t.assignee }}</td>
+        <td>{{ t.due }}</td>
+        <td>{% if t.done %}<span class="badge done">Done</span>{% else %}<span class="badge open">Open</span>{% endif %}</td>
+        <td>
+          {% if not t.done %}
+          <form method="post" action="{{ url_for('mark_done', task_id=t.id) }}">
+            <button type="submit" aria-label="Mark done: {{ t.title }}" title="Mark done: {{ t.title }}">Mark done</button>
+          </form>
+          {% endif %}
+        </td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</section>
+{% endblock %}

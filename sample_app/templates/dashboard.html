@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block title %}Dashboard{% endblock %}
+{% block content %}
+<h1>Dashboard</h1>
+<p class="muted">Progress across every project at a glance.</p>
+<div class="stats">
+  <div class="card stat"><span class="num">{{ stats.projects }}</span><span>Projects</span></div>
+  <div class="card stat"><span class="num">{{ stats.total }}</span><span>Total tasks</span></div>
+  <div class="card stat"><span class="num">{{ stats.open }}</span><span>Open tasks</span></div>
+  <div class="card stat"><span class="num">{{ stats.done }}</span><span>Completed tasks</span></div>
+  <div class="card stat"><span class="num">{{ stats.pct }}%</span><span>Completion rate</span></div>
+</div>
+<section class="card">
+  <h2>Progress by project</h2>
+  <table>
+    <thead><tr><th>Project</th><th>Owner</th><th>Open</th><th>Done</th><th>Progress</th></tr></thead>
+    <tbody>
+      {% for p in projects %}
+      <tr>
+        <td><a href="{{ url_for('project_detail', project_id=p.id) }}">{{ p.name }}</a></td>
+        <td>{{ p.owner }}</td>
+        <td>{{ p.progress.open }}</td>
+        <td>{{ p.progress.done }}</td>
+        <td><div class="bar small" aria-hidden="true"><span style="width: {{ p.progress.pct }}%"></span></div> {{ p.progress.pct }}%</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</section>
+{% endblock %}

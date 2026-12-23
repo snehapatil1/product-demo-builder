@@ -1,0 +1,66 @@
+[
+  {
+    "step_id": 1,
+    "instruction": "Type the demo email into the Email field",
+    "action": "type",
+    "target": "label=Email",
+    "value": "{{DEMO_USERNAME}}",
+    "expected_screen": "Sign-in page with the email filled in"
+  },
+  {
+    "step_id": 2,
+    "instruction": "Type the demo password into the Password field",
+    "action": "type",
+    "target": "label=Password",
+    "value": "{{DEMO_PASSWORD}}",
+    "expected_screen": "Sign-in page with the password hidden as dots"
+  },
+  {
+    "step_id": 3,
+    "instruction": "Click the Sign in button",
+    "action": "click",
+    "target": "text=Sign in",
+    "value": null,
+    "expected_screen": "Projects list with four project cards"
+  },
+  {
+    "step_id": 4,
+    "instruction": "Click the Website Redesign project",
+    "action": "click",
+    "target": "text=Website Redesign",
+    "value": null,
+    "expected_screen": "Website Redesign project page with its task list"
+  },
+  {
+    "step_id": 5,
+    "instruction": "Type Prepare launch checklist into the Task name field",
+    "action": "type",
+    "target": "label=Task name",
+    "value": "Prepare launch checklist",
+    "expected_screen": "Add a task form with the task name filled in"
+  },
+  {
+    "step_id": 6,
+    "instruction": "Click the Add task button",
+    "action": "click",
+    "target": "text=Add task",
+    "value": null,
+    "expected_screen": "Task list showing Prepare launch checklist as Open"
+  },
+  {
+    "step_id": 7,
+    "instruction": "Click Mark done for the Prepare launch checklist task",
+    "action": "click",
+    "target": "role=button[name=\"Mark done: Prepare launch checklist\"]",
+    "value": null,
+    "expected_screen": "Prepare launch checklist shown as Done"
+  },
+  {
+    "step_id": 8,
+    "instruction": "Click Dashboard in the top navigation",
+    "action": "click",
+    "target": "text=Dashboard",
+    "value": null,
+    "expected_screen": "Dashboard with task counts and progress by project"
+  }
+]

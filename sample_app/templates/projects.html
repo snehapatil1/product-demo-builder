@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}Projects{% endblock %}
+{% block content %}
+<h1>Projects</h1>
+<p class="muted">Open a project to see and update its tasks.</p>
+<div class="grid">
+  {% for p in projects %}
+  <article class="card project">
+    <h2><a href="{{ url_for('project_detail', project_id=p.id) }}">{{ p.name }}</a></h2>
+    <p>{{ p.description }}</p>
+    <p class="muted">Owner: {{ p.owner }}</p>
+    <div class="bar" aria-hidden="true"><span style="width: {{ p.progress.pct }}%"></span></div>
+    <p class="muted">{{ p.progress.done }} of {{ p.progress.total }} tasks done</p>
+  </article>
+  {% endfor %}
+</div>
+{% endblock %}
